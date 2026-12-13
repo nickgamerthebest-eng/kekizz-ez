@@ -1,0 +1,20 @@
+{
+  "name": "kekizz_ecode",
+  "version": "0.1.0",
+  "description": "Kekizz Ez - A terminal-based AI coding assistant",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "coding",
+    "assistant",
+    "kekizz"
+  ],
+  "author": "Kekizz Ez",
+  "license": "MIT",
+  "dependencies": {}
+}
